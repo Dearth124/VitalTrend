@@ -145,13 +145,13 @@ Both stores require a privacy policy **web link**. The page is ready in `docs/pr
    git branch -M main
    ```
    ```powershell
-   git remote add origin https://github.com/Dearth124/vitaltrend.git
+   git remote add origin https://github.com/Dearth124/VitalTrend.git
    ```
    ```powershell
    git push -u origin main
    ```
 4. On GitHub: your repository → **Settings → Pages** → Source: **Deploy from a branch** → Branch: **main**, folder **/docs** → **Save**.
-5. After a minute, your policy is at `https://dearth124.github.io/vitaltrend/privacy.html`. Open it to check.
+5. After a minute, your policy is at `https://dearth124.github.io/VitalTrend/privacy.html`. Open it to check.
 6. Put that address in **`src/config/app.ts`** (`PRIVACY_POLICY_URL`) and in `store/listing.md` and `store/privacy-forms.md`.
 
 ---

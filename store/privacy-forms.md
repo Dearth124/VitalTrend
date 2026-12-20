@@ -31,7 +31,7 @@ or a company working for you (analytics, ads, crash reporting, a server).
 
 App Store Connect → your app → **App Privacy**
 
-1. **Privacy Policy URL:** `https://dearth124.github.io/vitaltrend/privacy.html`
+1. **Privacy Policy URL:** `https://dearth124.github.io/VitalTrend/privacy.html`
 2. **"Do you or your third-party partners collect data from this app?"** → **No, we do not collect data from this app.**
 3. Result shown on the store: **"Data Not Collected."**
 
@@ -49,7 +49,7 @@ Play Console → your app → **Policy and programs → App content → Data saf
 | Does your app collect or share any of the required user data types? | **No** |
 | (If asked) Is all of the user data collected by your app encrypted in transit? | Not applicable: nothing is collected. |
 | (If asked) Do you provide a way for users to request that their data is deleted? | Not required when nothing is collected. You can still mention in-app deletion: Settings → Delete all my data. |
-| Privacy policy URL | `https://dearth124.github.io/vitaltrend/privacy.html` |
+| Privacy policy URL | `https://dearth124.github.io/VitalTrend/privacy.html` |
 
 Result shown on the store: **"No data collected"** and **"No data shared with third parties."**
 
