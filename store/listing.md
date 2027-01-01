@@ -89,7 +89,7 @@ First release.
 | Category (Apple) | Health & Fitness |
 | Category (Google) | Health & Fitness (or Medical; see `health-and-review-notes.md`) |
 | Price | Free |
-| Support URL | `https://dearth124.github.io/VitalTrend/` |
+| Support URL | `https://dearth124.github.io/VitalTrend/about.html` |
 | Privacy policy URL | `https://dearth124.github.io/VitalTrend/privacy.html` |
 | Contact email | vitaltrend.privatepolicy@gmail.com (Google shows it publicly) |
 | Copyright (Apple) | `2026 Your Name` |

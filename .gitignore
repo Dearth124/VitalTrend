@@ -1,4 +1,4 @@
-# Leading slash = only at the top level (docs/app contains folders with these names)
+# Leading slash = only at the top level (docs/ contains folders with these names)
 /node_modules/
 .expo/
 /dist/
