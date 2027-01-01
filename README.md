@@ -77,6 +77,12 @@ npm run web
 Then open http://localhost:8081. On the web, the date and time pickers are the browser's own, the PDF opens in a
 new tab for printing, and daily reminders aren't available (they need the phone app). Readings are saved in that browser.
 
+**Update the public website:** the home page is `docs/index.html`, and the web app is built into `docs/app`.
+After changing the app, run this, then commit and push:
+```powershell
+npm run build:site
+```
+
 **Tips**
 - If the phone can't connect (office or school Wi-Fi often blocks it), stop with `Ctrl+C` and run `npx expo start --tunnel`.
 - If Expo Go says the project's **SDK is incompatible**, upgrade the project to match your Expo Go:

@@ -1,6 +1,7 @@
-node_modules/
+# Leading slash = only at the top level (docs/app contains folders with these names)
+/node_modules/
 .expo/
-dist/
+/dist/
 web-build/
 expo-env.d.ts
 *.jks

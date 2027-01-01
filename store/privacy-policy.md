@@ -1,6 +1,6 @@
 # VitalTrend Privacy Policy
 
-_Last updated: November 29, 2026_
+_Last updated: January 1, 2027_
 
 > Keep this file and `docs/privacy.html` saying the same thing.
 
@@ -18,6 +18,10 @@ VitalTrend saves the following **only on your phone**, in the app's own private 
 - Your app settings: text size, and the time of your daily reminder
 
 We (the makers of VitalTrend) **cannot see this information**. The app has no server and never sends it over the internet.
+
+## The web browser version
+
+If you use VitalTrend in a web browser, your readings, profile and settings are saved only in that browser, on that device. They are not sent to us. Clearing the browser's site data deletes them. The website is hosted by GitHub Pages, and GitHub may record technical details of visits, such as IP addresses, under its own privacy policy.
 
 ## What we do NOT do
 

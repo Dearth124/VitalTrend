@@ -49,6 +49,8 @@ const config: ExpoConfig = {
     output: 'single',
     favicon: './assets/icon.png',
   },
+  // Only set when building the GitHub Pages version (scripts/build-site.js).
+  experiments: process.env.WEB_BASE_URL ? { baseUrl: process.env.WEB_BASE_URL } : undefined,
   // After you run `eas init` (README part 7), add the project ID it prints, like this:
   // extra: { eas: { projectId: '1a2b3c4d-....' } },
   plugins: [
